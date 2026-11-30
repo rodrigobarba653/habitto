@@ -1,0 +1,1 @@
+-- Local seed data. No tables are defined yet.

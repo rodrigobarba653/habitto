@@ -1,0 +1,25 @@
+@import "../../../packages/ui/src/global.css";
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f7f6f3;
+}
+
+.app-shell {
+  display: flex;
+  height: 100%;
+  min-height: 100%;
+  flex-direction: column;
+  background: #f7f6f3;
+}
+
+.app-shell > * {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}

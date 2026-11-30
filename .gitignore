@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+build/
+.turbo/
+*.tsbuildinfo
+
+# Next.js
+.next/
+out/
+.vercel/
+
+# Expo
+.expo/
+web-build/
+
+# Native projects generated later by Expo prebuild
+apps/mobile/ios/
+apps/mobile/android/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+supabase/.env
+
+# logs and OS
+*.log
+.DS_Store
